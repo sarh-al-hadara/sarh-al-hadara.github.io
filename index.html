@@ -83,6 +83,25 @@ footer{border-top:1px solid var(--line);padding:22px 0;font-size:12.5px;color:va
   section{padding:60px 0}
   .barrow div + div{border-left:none;border-top:1px solid var(--line)}
 }
+
+/* --- photographic hero --- */
+header{position:relative;padding:92px 0 100px;overflow:hidden;
+  background:#17150F url('hero-studio.jpg') center 58%/cover no-repeat}
+header::before{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(12,10,8,.58) 0%,rgba(12,10,8,.66) 50%,rgba(12,10,8,.86) 100%)}
+header .wrap{position:relative;z-index:1}
+header .mark img{filter:brightness(0) invert(1)}
+header .eyebrow{color:#E9A98A}
+header h1{color:#FFFFFF}
+header .hl{color:#F2855A}
+header .lead{color:rgba(255,255,255,.82)}
+header .barrow{border-top-color:rgba(255,255,255,.26);border-bottom-color:rgba(255,255,255,.26)}
+header .barrow div{color:rgba(255,255,255,.80)}
+header .barrow div + div{border-left-color:rgba(255,255,255,.26)}
+@media(max-width:640px){
+  header{padding:64px 0 72px}
+  header .barrow div + div{border-top-color:rgba(255,255,255,.26)}
+}
 </style>
 </head>
 <body>
@@ -214,11 +233,11 @@ footer{border-top:1px solid var(--line);padding:22px 0;font-size:12.5px;color:va
     <div class="facts">
       <div>
         <h4>Office</h4>
-        <p>Riyadh<br>Kingdom of Saudi Arabia</p>
+        <p>Building 2348, Al Qamah St<br>Al Arid District, Riyadh 13335<br>Kingdom of Saudi Arabia</p>
       </div>
       <div>
         <h4>Contact</h4>
-        <p><a href="mailto:ceo@sah-ksa.com">ceo@sah-ksa.com</a><br><a href="https://www.sah-ksa.com">www.sah-ksa.com</a></p>
+        <p><a href="tel:+966590425788">+966 59 042 5788</a><br><a href="mailto:ceo@sah-ksa.com">ceo@sah-ksa.com</a><br><a href="https://www.sah-ksa.com">www.sah-ksa.com</a></p>
       </div>
       <div>
         <h4>Registration</h4>
