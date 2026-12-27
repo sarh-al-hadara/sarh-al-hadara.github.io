@@ -84,7 +84,14 @@ details.menu .panel a:hover{color:var(--gold)}
 .pc span,.pc h3{position:relative;z-index:2}
 .pc span{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .pc h3{font-size:20px;margin-top:6px}
-.note{color:var(--ink-3);font-size:13px;margin-top:18px}
+.pc.next{background:linear-gradient(150deg,var(--navy-3) 0%,var(--navy) 100%);border:1px solid rgba(201,162,74,.45)}
+.pc.next::before{display:none}
+.pc.next p{position:relative;color:var(--ink-2);font-size:15px;margin-top:10px}
+.band{position:relative;margin-top:44px;overflow:hidden;border:1px solid var(--line)}
+.band img{width:100%;height:clamp(150px,24vw,260px);object-fit:cover;object-position:center 30%}
+.band .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));background:var(--navy);border-top:2px solid var(--gold)}
+.band .nums div{padding:20px 22px;color:var(--ink-2);font-size:14px}
+.band .nums b{display:block;font-size:34px;font-weight:800;color:var(--gold);letter-spacing:-.02em}
 
 /* why */
 .why{background:var(--paper);color:var(--dark-ink)}
@@ -112,6 +119,8 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
 .ci{display:flex;gap:10px;align-items:flex-start}
 .ci svg{width:16px;height:16px;flex:none;margin-top:6px;stroke:var(--gold)}
 .base{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--ink-3);font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.wa:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:640px){section{padding:60px 0}.card{min-height:290px}}
 </style>
@@ -150,9 +159,9 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
       <a class="btn line" href="#projects">View Projects</a>
     </div>
     <div class="facts">
+      <div><b>10</b>Orangetheory studios</div>
+      <div><b>7</b>Club Pilates studios</div>
       <div><b>2014</b>Operating since</div>
-      <div><b>10+</b>Studio fit-outs delivered</div>
-      <div><b>4</b>Cities served in KSA</div>
     </div>
   </div>
 </header>
@@ -167,8 +176,7 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
         <h3>Civil &amp; Structural Works</h3>
         <p>Foundations, structures, drainage, external works, dismantling and site preparation.</p>
         <a href="#contact">Learn more ›</a></div>
-      <div class="card plain">
-        <svg viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 4L12 27h11l-2 17 15-24H25l1-16z"/></svg>
+      <div class="card"><div class="ph" style="background-image:url('svc-mep.jpg');background-position:center 70%"></div>
         <h3>MEP Services</h3>
         <p>Electrical, plumbing, HVAC and fire-fighting, through licensed and government-registered trade partners.</p>
         <a href="#contact">Learn more ›</a></div>
@@ -197,13 +205,23 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
 <section id="projects" class="alt">
   <div class="wrap">
     <div class="kick">Selected work</div>
-    <h2>Projects delivered in Riyadh.</h2>
-    <p class="intro">Fit-out-led work where the opening date is fixed long before the site is ready.</p>
+    <h2>Trusted by leading brands in Riyadh.</h2>
+    <p class="intro">Fit-out partner for fitness and hospitality brands that open on a fixed date. More Orangetheory and Club Pilates branches are now under way in Riyadh and Jeddah.</p>
+    <div class="band">
+      <img src="proj-otf-front.jpg" alt="Orangetheory Fitness shopfront in Riyadh" loading="lazy">
+      <div class="nums">
+        <div><b>10</b>Orangetheory Fitness studios delivered</div>
+        <div><b>7</b>Club Pilates studios delivered</div>
+        <div><b>2</b>Cities with new branches under way</div>
+      </div>
+    </div>
     <div class="proj">
-      <div class="pc"><img src="work-otf-reception.jpg" alt="Fitness studio reception after fit-out" loading="lazy"><span>Fit-out &amp; finishing</span><h3>Fitness Studio Fit-Out</h3></div>
-      <div class="pc"><img src="hero-studio.jpg" alt="Finished fitness studio interior with lighting" loading="lazy"><span>Turnkey interiors</span><h3>Studio Interior &amp; Lighting</h3></div>
+      <div class="pc"><img src="proj-otf-studio.jpg" alt="Orangetheory studio floor with rowers and weight racks" loading="lazy"><span>Fitness fit-out · 10 studios</span><h3>Orangetheory Fitness</h3></div>
+      <div class="pc"><img src="proj-clubpilates.jpg" alt="Club Pilates studio with reformers and blue lighting" loading="lazy"><span>Fitness fit-out · 7 studios</span><h3>Club Pilates</h3></div>
+      <div class="pc"><img src="proj-pao.jpg" alt="PAO restaurant interior with thatch canopy and pendant lights" loading="lazy"><span>F&amp;B fit-out</span><h3>PAO Restaurant, Riyadh Park Mall</h3></div>
+      <div class="pc"><img src="hero-studio.jpg" alt="Finished Orangetheory studio interior with lighting" loading="lazy"><span>Turnkey interiors</span><h3>Studio Interior &amp; Lighting</h3></div>
       <div class="pc"><img src="work-capitalgate-mep.jpg" alt="Rooftop slab works at Capital Gate, Riyadh" loading="lazy"><span>MEP works</span><h3>Capital Gate, Exit 6</h3></div>
-      <div class="pc"><img src="work-dual-site.jpg" alt="Two studio units side by side under fit-out" loading="lazy"><span>Multi-site delivery</span><h3>Twin Studio Sites</h3></div>
+      <div class="pc next"><span>Now building</span><h3>KidStrong, first branch</h3><p>Takhassusi Road, Riyadh. Full civil and MEP works for a new brand in the Kingdom.</p></div>
     </div>
   </div>
 </section>
@@ -215,8 +233,9 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
     <div class="list">
       <div class="item"><div class="n">01</div><h3>End-to-End Delivery</h3><p>Single-point accountability from design coordination through final handover.</p></div>
       <div class="item"><div class="n">02</div><h3>Licensed Trade Partners</h3><p>In-house teams, backed by government-registered specialists holding the certificates each trade requires.</p></div>
-      <div class="item"><div class="n">03</div><h3>Riyadh-Based Since 2014</h3><p>Working knowledge of local suppliers, authorities and site conditions across the Kingdom.</p></div>
+      <div class="item"><div class="n">03</div><h3>20+ Years of Experience</h3><p>Founder-led since 2004: electrical works in Pakistan, including 400 Zong tower sites across Punjab with partners such as Huawei and China Comservice, then contracting in Riyadh since 2014.</p></div>
       <div class="item"><div class="n">04</div><h3>Built to Code</h3><p>Delivery to Saudi Civil Defense, SASO and municipal (Baladiya) requirements.</p></div>
+      <div class="item"><div class="n">05</div><h3>International Clients</h3><p>We work with clients from Saudi Arabia, Pakistan, the UAE, Thailand and the USA.</p></div>
     </div>
   </div>
 </section>
@@ -228,6 +247,7 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
     <p class="intro">Tell us about your site and your opening date. We will come back with a clear scope and quotation.</p>
     <div class="cta">
       <a class="btn gold" href="tel:+966590425788">Call +966 59 042 5788</a>
+      <a class="btn line" href="https://wa.me/923218413283">WhatsApp +92 321 8413283</a>
       <a class="btn line" href="mailto:ceo@sah-ksa.com">Email ceo@sah-ksa.com</a>
     </div>
   </div>
@@ -252,6 +272,7 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
         <h4>Contact</h4>
         <p class="ci"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Building 2348, Al Qamah St, Al Arid District, Riyadh 13335</span></p>
         <p class="ci"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-3 2a11 11 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><a href="tel:+966590425788">+966 59 042 5788</a></p>
+        <p class="ci"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z"/></svg><a href="https://wa.me/923218413283">WhatsApp +92 321 8413283</a></p>
         <p class="ci"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:ceo@sah-ksa.com">ceo@sah-ksa.com</a></p>
       </div>
     </div>
@@ -261,6 +282,8 @@ footer h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppe
     </div>
   </div>
 </footer>
+
+<a class="wa" href="https://wa.me/923218413283" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.4 14.4 0 005.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 002.1-1.5 2.6 2.6 0 00.2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 </body>
 </html>
