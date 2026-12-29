@@ -114,6 +114,8 @@ nav .lang{border:1px solid var(--line);border-radius:999px;padding:6px 12px;colo
 .g img{width:100%;height:auto;transition:transform .6s ease}
 .g:hover img{transform:scale(1.04)}
 .g span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;font-size:14px;background:linear-gradient(180deg,transparent,rgba(11,16,32,.9))}
+.more{text-align:center;margin:26px 0 0}
+.more .btn{background:transparent;font-family:inherit;cursor:pointer}.more .btn[hidden]{display:none}
 .g small{display:block;color:var(--gold2);font-size:12px;font-weight:600}
 @media(max-width:620px){.grid{columns:2;column-gap:10px}.g{margin-bottom:10px;border-radius:10px}.g span{font-size:13px;padding:28px 10px 10px;line-height:1.35}.g small{font-size:11px}}
 dialog{border:0;padding:0;background:rgba(6,9,18,.96);width:100vw;height:100svh;max-width:none;max-height:none;color:var(--ink)}
@@ -291,6 +293,7 @@ h1,h2,h3{line-height:1.35;font-weight:700}
     <div class="head rv"><div><h2>أعمال مختارة</h2><p class="lead">صور حقيقية من مواقعنا. اضغط على أي صورة لعرضها بالحجم الكامل.</p></div></div>
     <div class="chips" id="chips" role="group" aria-label="تصفية المشاريع"></div>
     <div class="grid" id="grid"></div>
+    <p class="more"><button type="button" class="btn ghost" id="more" hidden></button></p>
   </div>
 </section>
 
@@ -393,15 +396,21 @@ const svc=[
   ['civil-blockwork','الأعمال المدنية والإنشائية','أعمال البلوك والخرسانة والهدم والقواعد والأعمال الخارجية.'],
   ['','المظلات والأعمال الخارجية والصيانة','مظلات حديثة، وتجهيز قواعد الملاعب، وصيانة دورية للمباني.']
 ];
-const cats=['All','Fitness studios','Hospitality','Ceilings','MEP & civil'];
-const catL={'All':'الكل','Fitness studios':'استوديوهات اللياقة','Hospitality':'الضيافة','Ceilings':'الأسقف','MEP & civil':'الكهروميكانيك والمدني'};
+const cats=['All','Fitness studios','Hospitality','Ceilings','MEP & civil','Buildings'];
+const catL={'All':'الكل','Fitness studios':'استوديوهات اللياقة','Hospitality':'الضيافة','Ceilings':'الأسقف','MEP & civil':'الكهروميكانيك والمدني','Buildings':'المباني'};
 const work=[
   ['fit-reception','Fitness studios','استقبال وكاونتر الاستوديو','الرياض'],
+  ['fit-cp-kingabdullah','Fitness studios','كلوب بيلاتس، طريق الملك عبدالله: الاستقبال والاستوديو','الرياض'],
   ['ceiling-round','Ceilings','سقف مضيء دائري','مكتب تنفيذي'],
+  ['fit-otf-kingabdullah','Fitness studios','أورنج ثيوري فتنس 09، فرع طريق الملك عبدالله: الاستقبال وصالة التمارين','الرياض'],
   ['pao-ceiling','Hospitality','سقف شرائح خشبية منحني','مطعم، الرياض'],
+  ['civil-basement-wide','MEP & civil','هيكل القبو، منظر واسع','الأعمال المدنية'],
   ['fit-studio-mural','Fitness studios','صالة استوديو بجدارية مطبوعة','الرياض'],
+  ['fit-pilates-finishing','Fitness studios','استوديو بيلاتس في مرحلة التشطيب','الرياض'],
   ['ceiling-boardroom','Ceilings','سقف مضيء لقاعة اجتماعات','مكتب شركة'],
+  ['mep-khurais-night','MEP & civil','مركز تجاري، طريق خريص: أعمال كهروميكانيكية، 2022 إلى 2023','الأعمال الكهروميكانيكية'],
   ['pao-sign','Hospitality','حروف اللوحة على واجهة من القش','مطعم، الرياض'],
+  ['civil-basement-steel','MEP & civil','أعمال البلوك والحديد في القبو','الأعمال المدنية'],
   ['fit-glass-studio','Fitness studios','واجهة استوديو زجاجية بدون إطار','الرياض'],
   ['mep-panel','MEP & civil','توصيلات لوحة التوزيع','الأعمال الكهروميكانيكية'],
   ['fit-reception-wall','Fitness studios','استقبال بجدار كتابي مميز','الرياض'],
@@ -414,8 +423,11 @@ const work=[
   ['ceiling-install','Ceilings','تركيب الغشاء فوق شبكة LED','في الموقع'],
   ['civil-blockwork','MEP & civil','أعمال البلوك والسقالات','الأعمال المدنية'],
   ['ceiling-install-wide','Ceilings','سقف مضيء كبير أثناء التركيب','في الموقع'],
-  ['civil-rebar','MEP & civil','تسليح البلاطة قبل صب الخرسانة','الأعمال المدنية']
+  ['civil-rebar','MEP & civil','تسليح البلاطة قبل صب الخرسانة','الأعمال المدنية'],
+  ['civil-column-base','MEP & civil','قاعدة عمود حديدي وخدمات في الموقع','الأعمال المدنية'],
+  ['bld-almalqa-village','Buildings','قرية الملقا','الرياض']
 ];
+const dim={"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000]};
 const steps=[
   ['<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>','مسح الموقع','يزور فريقنا موقعك ويرسل الصور والفيديو إلى مكتبنا الرئيسي.'],
   ['<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>','تصوّر ثلاثي الأبعاد','يحوّل مهندسونا ومعماريونا فكرتك إلى مناظر واقعية ثلاثية الأبعاد تُرسل مع عرض السعر.'],
@@ -445,11 +457,14 @@ $('svc').innerHTML=svc.map(s=>s[0]
   :`<article class="s plain rv"><svg viewBox="0 0 48 48"><path d="M4 22 24 8l20 14"/><path d="M10 18v24M38 18v24M4 42h40"/></svg><div><h3>${s[1]}</h3><p>${s[2]}</p></div></article>`).join('');
 
 /* gallery */
-let cur='All',list=work,li=0;
+let cur='All',list=work,li=0,all=false;
 $('chips').innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c==='All'}">${catL[c]}</button>`).join('');
 const draw=()=>{list=cur==='All'?work:work.filter(w=>w[1]===cur);
-  $('grid').innerHTML=list.map((w,i)=>`<button type="button" class="g" data-i="${i}"><img src="../img/${w[0]}.jpg" alt="${w[2]}" loading="lazy"><span><small>${w[3]}</small>${w[2]}</span></button>`).join('')};
+  const show=cur==='All'&&!all?list.slice(0,12):list;
+  $('grid').innerHTML=show.map((w,i)=>`<button type="button" class="g" data-i="${i}"><img src="../img/${w[0]}.jpg" alt="${w[2]}" width="${dim[w[0]][0]}" height="${dim[w[0]][1]}" loading="lazy"><span><small>${w[3]}</small>${w[2]}</span></button>`).join('');
+  $('more').hidden=show.length===list.length;$('more').textContent=`عرض كل الصور (${list.length})`};
 draw();
+$('more').onclick=()=>{all=true;draw()};
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;
   [...$('chips').children].forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
 const lb=$('lb');
