@@ -71,7 +71,7 @@ header{gap:8px}.brand span{white-space:nowrap;font-size:14px}.quote{padding:0 12
 </head>
 <body>
 <canvas id="c" role="img" aria-label="3D particle model of the selected project"></canvas>
-<p class="nogl" id="nogl">This phone could not start the 3D view. The project list below still works.</p>
+<p class="nogl" id="nogl" data-t="nogl">This phone could not start the 3D view. The project list below still works.</p>
 <div class="ui">
   <div>
     <header>
@@ -103,8 +103,8 @@ header{gap:8px}.brand span{white-space:nowrap;font-size:14px}.quote{padding:0 12
 <script>
 /* ---------- text ---------- */
 const T={
- en:{quote:'Get a quote',h1:'Drawn before it is built',lead:'Pick a project, then press the gold button to watch the site turn into the finished space.',hint:'Drag to turn · Pinch to zoom · Tap the ground for a ripple · Illustrative models, not to scale',before:'Site before work',after:'Finished space',design:'3D design',toAfter:'Build it',toBefore:'Show before',lang:'عربي',slips:'Projects',canvas:'3D particle model of the selected project'},
- ar:{quote:'اطلب عرض سعر',h1:'نرسمه قبل أن نبنيه',lead:'اختر مشروعًا، ثم اضغط الزر الذهبي لترى الموقع يتحوّل إلى المساحة المكتملة.',hint:'اسحب للتدوير · قرّب بإصبعين · المس الأرض لموجة ضوء · نماذج توضيحية، ليست بمقياس رسم',before:'الموقع قبل العمل',after:'المساحة المكتملة',design:'تصميم ثلاثي الأبعاد',toAfter:'ابنِها',toBefore:'اعرض ما قبل',lang:'English',slips:'المشاريع',canvas:'نموذج جسيمات ثلاثي الأبعاد للمشروع المختار'}
+ en:{quote:'Get a quote',h1:'Drawn before it is built',lead:'Pick a project, then press the gold button to watch the site turn into the finished space.',nogl:'This device could not start the 3D view. The project list below still works.',hint:'Drag to turn · Pinch to zoom · Tap the ground for a ripple · Illustrative models, not to scale',before:'Site before work',after:'Finished space',design:'3D design',toAfter:'Build it',toBefore:'Show before',lang:'عربي',slips:'Projects',canvas:'3D particle model of the selected project'},
+ ar:{quote:'اطلب عرض سعر',h1:'نرسمه قبل أن نبنيه',lead:'اختر مشروعًا، ثم اضغط الزر الذهبي لترى الموقع يتحوّل إلى المساحة المكتملة.',nogl:'تعذّر تشغيل العرض ثلاثي الأبعاد على هذا الجهاز. قائمة المشاريع بالأسفل ما زالت تعمل.',hint:'اسحب للتدوير · قرّب بإصبعين · المس الأرض لموجة ضوء · نماذج توضيحية، ليست بمقياس رسم',before:'الموقع قبل العمل',after:'المساحة المكتملة',design:'تصميم ثلاثي الأبعاد',toAfter:'ابنِها',toBefore:'اعرض ما قبل',lang:'English',slips:'المشاريع',canvas:'نموذج جسيمات ثلاثي الأبعاد للمشروع المختار'}
 };
 const PROJ=[
  {id:'fitness',en:['Boutique fitness studio','Riyadh','Commercial fit-out'],ar:['استوديو لياقة','الرياض','التجهيز الداخلي التجاري'],built:true},
