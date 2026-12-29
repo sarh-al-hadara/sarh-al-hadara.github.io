@@ -12,4 +12,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sah-ksa.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://sah-ksa.com/ar/"/>
   </url>
+  <url>
+    <loc>https://sah-ksa.com/design/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sah-ksa.com/design/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sah-ksa.com/ar/design/"/>
+  </url>
+  <url>
+    <loc>https://sah-ksa.com/ar/design/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sah-ksa.com/design/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sah-ksa.com/ar/design/"/>
+  </url>
 </urlset>
