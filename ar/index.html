@@ -79,14 +79,16 @@ nav .lang{border:1px solid var(--line);border-radius:999px;padding:6px 12px;colo
 .brands p{text-align:center;color:var(--ink2);font-size:14px;margin-bottom:20px}
 .marquee{position:relative;overflow:hidden;direction:ltr;outline:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marquee:focus-visible{outline:1px solid var(--gold);outline-offset:6px;border-radius:8px}
-.track{display:flex;width:max-content;animation:roll 38s linear infinite}
+.track{display:flex;width:max-content;animation:roll 60s linear infinite}
 .marquee:hover .track,.marquee:focus-within .track,.marquee.hold .track{animation-play-state:paused}
 [dir=rtl] .track{animation-direction:reverse}
 @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.logos{display:flex;align-items:center;gap:56px;padding-inline-end:56px;flex:none}
-.logos img{height:30px;width:auto;flex:none}
+.logos{display:flex;align-items:center;gap:40px;padding-inline-end:40px;flex:none}
+.tile{display:flex;align-items:center;height:58px;padding:9px 16px;border-radius:12px;background:#f6f3ec;flex:none}
+.tile img{height:40px;width:auto}
+.tile.dk{background:transparent;border:1px solid var(--line)}
 .logos .word{font-family:var(--serif);font-size:26px;font-weight:600;color:#fff;white-space:nowrap;flex:none}
-@media(max-width:700px){.logos{gap:40px;padding-inline-end:40px}.logos img{height:26px}.logos .word{font-size:23px}.track{animation-duration:30s}}
+@media(max-width:700px){.logos{gap:28px;padding-inline-end:28px}.tile{height:50px;padding:8px 12px}.tile img{height:34px}.logos .word{font-size:23px}.track{animation-duration:48s}}
 @media(prefers-reduced-motion:reduce){.marquee{-webkit-mask-image:none;mask-image:none}.track{animation:none;width:auto;justify-content:center}.logos{flex-wrap:wrap;justify-content:center;gap:22px 48px;padding:0;flex:1}.logos[aria-hidden]{display:none}}
 
 /* services */
@@ -265,23 +267,35 @@ h1,h2,h3{line-height:1.35;font-weight:700}
     <div class="marquee" tabindex="0" role="region" aria-label="عملاؤنا">
       <div class="track">
       <div class="logos">
-        <img src="../clients/orangetheory.png" alt="Orangetheory Fitness" width="124" height="30">
-        <img src="../clients/club-pilates.png" alt="Club Pilates" width="137" height="30">
-        <img src="../clients/kidstrong.png" alt="KidStrong" width="148" height="30">
-        <span class="word">PAO</span>
-        <span class="word">Jarir Bookstore</span>
+        <span class="tile"><img src="../clients/orangetheory.png" alt="Orangetheory Fitness" width="166" height="40"></span>
+        <span class="tile"><img src="../clients/club-pilates.png" alt="Club Pilates" width="183" height="40"></span>
+        <span class="tile dk"><img src="../clients/kidstrong.png" alt="KidStrong" width="198" height="40"></span>
+        <span class="tile"><img src="../clients/jarir-bookstore.png" alt="Jarir Bookstore" width="162" height="40"></span>
+        <span class="tile"><img src="../clients/pao.png" alt="PAO" width="55" height="40"></span>
+        <span class="tile"><img src="../clients/saudi-ceramics.png" alt="Saudi Ceramics" width="137" height="40"></span>
         <span class="word">Kite Arabia</span>
+        <span class="tile"><img src="../clients/jarir-real-estate.png" alt="Jarir Real Estate" width="54" height="40"></span>
+        <span class="tile"><img src="../clients/gulf-real-estate.png" alt="Gulf Real Estate" width="106" height="40"></span>
+        <span class="tile"><img src="../clients/fa-management.png" alt="FA Management" width="102" height="40"></span>
+        <span class="tile"><img src="../clients/jarir-investment.png" alt="Jarir Investment" width="57" height="40"></span>
+        <span class="tile"><img src="../clients/al-saif-sons.png" alt="Ahmad Muhammed Al-Saif and Sons Trading and Investment Company" width="43" height="40"></span>
         <span class="word">PISES</span>
         <span class="word">Robin Plaza</span>
         <span class="word">Capital Gate</span>
       </div>
       <div class="logos" aria-hidden="true">
-        <img src="../clients/orangetheory.png" alt="" width="124" height="30">
-        <img src="../clients/club-pilates.png" alt="" width="137" height="30">
-        <img src="../clients/kidstrong.png" alt="" width="148" height="30">
-        <span class="word">PAO</span>
-        <span class="word">Jarir Bookstore</span>
+        <span class="tile"><img src="../clients/orangetheory.png" alt="" width="166" height="40"></span>
+        <span class="tile"><img src="../clients/club-pilates.png" alt="" width="183" height="40"></span>
+        <span class="tile dk"><img src="../clients/kidstrong.png" alt="" width="198" height="40"></span>
+        <span class="tile"><img src="../clients/jarir-bookstore.png" alt="" width="162" height="40"></span>
+        <span class="tile"><img src="../clients/pao.png" alt="" width="55" height="40"></span>
+        <span class="tile"><img src="../clients/saudi-ceramics.png" alt="" width="137" height="40"></span>
         <span class="word">Kite Arabia</span>
+        <span class="tile"><img src="../clients/jarir-real-estate.png" alt="" width="54" height="40"></span>
+        <span class="tile"><img src="../clients/gulf-real-estate.png" alt="" width="106" height="40"></span>
+        <span class="tile"><img src="../clients/fa-management.png" alt="" width="102" height="40"></span>
+        <span class="tile"><img src="../clients/jarir-investment.png" alt="" width="57" height="40"></span>
+        <span class="tile"><img src="../clients/al-saif-sons.png" alt="" width="43" height="40"></span>
         <span class="word">PISES</span>
         <span class="word">Robin Plaza</span>
         <span class="word">Capital Gate</span>
