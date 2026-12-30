@@ -84,11 +84,11 @@ nav .lang{border:1px solid var(--line);border-radius:999px;padding:6px 12px;colo
 [dir=rtl] .track{animation-direction:reverse}
 @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .logos{display:flex;align-items:center;gap:40px;padding-inline-end:40px;flex:none}
-.tile{display:flex;align-items:center;height:58px;padding:9px 16px;border-radius:12px;background:#f6f3ec;flex:none}
-.tile img{height:40px;width:auto}
-.tile.dk{background:transparent;border:1px solid var(--line)}
+.tile{display:flex;align-items:center;flex:none}
+.tile img{height:46px;width:auto}
+.tile.lt img{filter:drop-shadow(0 0 .6px #fff) drop-shadow(0 0 .6px #fff)}
 .logos .word{font-family:var(--serif);font-size:26px;font-weight:600;color:#fff;white-space:nowrap;flex:none}
-@media(max-width:700px){.logos{gap:28px;padding-inline-end:28px}.tile{height:50px;padding:8px 12px}.tile img{height:34px}.logos .word{font-size:23px}.track{animation-duration:48s}}
+@media(max-width:700px){.logos{gap:28px;padding-inline-end:28px}.tile img{height:38px}.logos .word{font-size:23px}.track{animation-duration:48s}}
 @media(prefers-reduced-motion:reduce){.marquee{-webkit-mask-image:none;mask-image:none}.track{animation:none;width:auto;justify-content:center}.logos{flex-wrap:wrap;justify-content:center;gap:22px 48px;padding:0;flex:1}.logos[aria-hidden]{display:none}}
 
 /* services */
@@ -250,35 +250,35 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="marquee" tabindex="0" role="region" aria-label="Our clients">
       <div class="track">
       <div class="logos">
-        <span class="tile"><img src="clients/orangetheory.png" alt="Orangetheory Fitness" width="166" height="40"></span>
-        <span class="tile"><img src="clients/club-pilates.png" alt="Club Pilates" width="183" height="40"></span>
-        <span class="tile dk"><img src="clients/kidstrong.png" alt="KidStrong" width="198" height="40"></span>
-        <span class="tile"><img src="clients/jarir-bookstore.png" alt="Jarir Bookstore" width="162" height="40"></span>
-        <span class="tile"><img src="clients/pao.png" alt="PAO" width="55" height="40"></span>
-        <span class="tile"><img src="clients/saudi-ceramics.png" alt="Saudi Ceramics" width="137" height="40"></span>
+        <span class="tile"><img src="clients/orangetheory.png" alt="Orangetheory Fitness" width="191" height="46"></span>
+        <span class="tile"><img src="clients/club-pilates.png" alt="Club Pilates" width="210" height="46"></span>
+        <span class="tile"><img src="clients/kidstrong.png" alt="KidStrong" width="227" height="46"></span>
+        <span class="tile"><img src="clients/jarir-bookstore.png" alt="Jarir Bookstore" width="187" height="46"></span>
+        <span class="tile"><img src="clients/pao.png" alt="PAO" width="65" height="46"></span>
+        <span class="tile lt"><img src="clients/saudi-ceramics.png" alt="Saudi Ceramics" width="157" height="46"></span>
         <span class="word">Kite Arabia</span>
-        <span class="tile"><img src="clients/jarir-real-estate.png" alt="Jarir Real Estate" width="54" height="40"></span>
-        <span class="tile"><img src="clients/gulf-real-estate.png" alt="Gulf Real Estate" width="106" height="40"></span>
-        <span class="tile"><img src="clients/fa-management.png" alt="FA Management" width="102" height="40"></span>
-        <span class="tile"><img src="clients/jarir-investment.png" alt="Jarir Investment" width="57" height="40"></span>
-        <span class="tile"><img src="clients/al-saif-sons.png" alt="Ahmad Muhammed Al-Saif and Sons Trading and Investment Company" width="43" height="40"></span>
+        <span class="tile lt"><img src="clients/jarir-real-estate.png" alt="Jarir Real Estate" width="62" height="46"></span>
+        <span class="tile lt"><img src="clients/gulf-real-estate.png" alt="Gulf Real Estate" width="122" height="46"></span>
+        <span class="tile lt"><img src="clients/fa-management.png" alt="FA Management" width="117" height="46"></span>
+        <span class="tile lt"><img src="clients/jarir-investment.png" alt="Jarir Investment" width="66" height="46"></span>
+        <span class="tile lt"><img src="clients/al-saif-sons.png" alt="Ahmad Muhammed Al-Saif and Sons Trading and Investment Company" width="50" height="46"></span>
         <span class="word">PISES</span>
         <span class="word">Robin Plaza</span>
         <span class="word">Capital Gate</span>
       </div>
       <div class="logos" aria-hidden="true">
-        <span class="tile"><img src="clients/orangetheory.png" alt="" width="166" height="40"></span>
-        <span class="tile"><img src="clients/club-pilates.png" alt="" width="183" height="40"></span>
-        <span class="tile dk"><img src="clients/kidstrong.png" alt="" width="198" height="40"></span>
-        <span class="tile"><img src="clients/jarir-bookstore.png" alt="" width="162" height="40"></span>
-        <span class="tile"><img src="clients/pao.png" alt="" width="55" height="40"></span>
-        <span class="tile"><img src="clients/saudi-ceramics.png" alt="" width="137" height="40"></span>
+        <span class="tile"><img src="clients/orangetheory.png" alt="" width="191" height="46"></span>
+        <span class="tile"><img src="clients/club-pilates.png" alt="" width="210" height="46"></span>
+        <span class="tile"><img src="clients/kidstrong.png" alt="" width="227" height="46"></span>
+        <span class="tile"><img src="clients/jarir-bookstore.png" alt="" width="187" height="46"></span>
+        <span class="tile"><img src="clients/pao.png" alt="" width="65" height="46"></span>
+        <span class="tile lt"><img src="clients/saudi-ceramics.png" alt="" width="157" height="46"></span>
         <span class="word">Kite Arabia</span>
-        <span class="tile"><img src="clients/jarir-real-estate.png" alt="" width="54" height="40"></span>
-        <span class="tile"><img src="clients/gulf-real-estate.png" alt="" width="106" height="40"></span>
-        <span class="tile"><img src="clients/fa-management.png" alt="" width="102" height="40"></span>
-        <span class="tile"><img src="clients/jarir-investment.png" alt="" width="57" height="40"></span>
-        <span class="tile"><img src="clients/al-saif-sons.png" alt="" width="43" height="40"></span>
+        <span class="tile lt"><img src="clients/jarir-real-estate.png" alt="" width="62" height="46"></span>
+        <span class="tile lt"><img src="clients/gulf-real-estate.png" alt="" width="122" height="46"></span>
+        <span class="tile lt"><img src="clients/fa-management.png" alt="" width="117" height="46"></span>
+        <span class="tile lt"><img src="clients/jarir-investment.png" alt="" width="66" height="46"></span>
+        <span class="tile lt"><img src="clients/al-saif-sons.png" alt="" width="50" height="46"></span>
         <span class="word">PISES</span>
         <span class="word">Robin Plaza</span>
         <span class="word">Capital Gate</span>
