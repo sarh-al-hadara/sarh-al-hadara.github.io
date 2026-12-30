@@ -461,7 +461,7 @@ const work=[
   ['civil-column-base','MEP & civil','قاعدة عمود حديدي وخدمات في الموقع','الأعمال المدنية'],
   ['bld-almalqa-village','Buildings','قرية الملقا','الرياض']
 ];
-const dim={"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000]};
+const dim={"fit-cp-kingabdullah":[1012,683],"fit-otf-kingabdullah":[1021,700],"civil-basement-wide":[1600,721],"fit-pilates-finishing":[1200,1600],"mep-khurais-night":[972,669],"civil-basement-steel":[1600,1232],"civil-column-base":[900,1600],"bld-almalqa-village":[683,543],"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000]};
 const steps=[
   ['<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>','مسح الموقع','يزور فريقنا موقعك ويرسل الصور والفيديو إلى مكتبنا الرئيسي.'],
   ['<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>','تصوّر ثلاثي الأبعاد','يحوّل مهندسونا ومعماريونا فكرتك إلى مناظر واقعية ثلاثية الأبعاد تُرسل مع عرض السعر.'],
@@ -495,7 +495,7 @@ let cur='All',list=work,li=0,all=false;
 $('chips').innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c==='All'}">${catL[c]}</button>`).join('');
 const draw=()=>{list=cur==='All'?work:work.filter(w=>w[1]===cur);
   const show=cur==='All'&&!all?list.slice(0,12):list;
-  $('grid').innerHTML=show.map((w,i)=>`<button type="button" class="g" data-i="${i}"><img src="../img/${w[0]}.jpg" alt="${w[2]}" width="${dim[w[0]][0]}" height="${dim[w[0]][1]}" loading="lazy"><span><small>${w[3]}</small>${w[2]}</span></button>`).join('');
+  $('grid').innerHTML=show.map((w,i)=>`<button type="button" class="g" data-i="${i}"><img src="../img/${w[0]}.jpg" alt="${w[2]}" width="${(dim[w[0]]||[1200,900])[0]}" height="${(dim[w[0]]||[1200,900])[1]}" loading="lazy"><span><small>${w[3]}</small>${w[2]}</span></button>`).join('');
   $('more').hidden=show.length===list.length;$('more').textContent=`عرض كل الصور (${list.length})`};
 draw();
 $('more').onclick=()=>{all=true;draw()};
