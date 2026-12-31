@@ -225,6 +225,26 @@ h1,h2,h3{line-height:1.35;font-weight:700}
 .contact::before{background:linear-gradient(270deg,var(--bg) 20%,rgba(11,16,32,.6))}
 .ct{right:auto;left:18px;align-items:flex-start}.tag{left:auto;right:14px}
 .facts b{font-family:Manrope,system-ui,sans-serif;font-weight:700}
+
+/* featured projects */
+.prj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2)}
+.pc .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg3)}
+.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.pc:hover .ph img{transform:scale(1.05)}
+.pc .ph.logo{display:grid;place-items:center;background:radial-gradient(120% 90% at 100% 0%,rgba(214,180,112,.3),transparent 60%),var(--bg3)}
+.pc .ph.logo img{width:62%;height:auto;object-fit:contain}
+.pc .st{position:absolute;top:14px;inset-inline-start:14px;background:rgba(11,16,32,.78);border:1px solid var(--line);color:var(--gold2);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pc .st.live{background:var(--gold);color:#141008;border-color:var(--gold)}
+.pc .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc .tg{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pc h3{font-size:28px}
+.pc p{color:var(--ink2);font-size:15px}
+.pc .mt{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#d2ccc1}
+.pc .mt a{color:var(--gold2);font-weight:600;text-decoration:none;white-space:nowrap}
+.pc .mt a:hover{text-decoration:underline}
+@media(max-width:980px){.prj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.prj{grid-template-columns:minmax(0,1fr)}.pc h3{font-size:25px}}
 </style>
 </head>
 <body>
@@ -233,7 +253,7 @@ h1,h2,h3{line-height:1.35;font-weight:700}
   <div class="wrap bar">
     <a class="brand" href="#home"><img src="../img/mark-gold.png" alt="شعار SAH KSA Services"><span>SAH KSA Services</span></a>
     <nav>
-      <a href="#work">أعمالنا</a><a href="#services">الخدمات</a><a href="#ceilings">الأسقف</a><a href="#drawings">المخططات</a><a href="#process">كيف نعمل</a>
+      <a href="#projects">المشاريع</a><a href="#work">أعمالنا</a><a href="#services">الخدمات</a><a href="#ceilings">الأسقف</a><a href="#drawings">المخططات</a><a href="#process">كيف نعمل</a>
       <a class="lang" href="/" lang="en" hreflang="en">English</a>
       <a class="btn" href="#contact">اطلب عرض سعر</a>
     </nav>
@@ -312,6 +332,20 @@ h1,h2,h3{line-height:1.35;font-weight:700}
       <a class="btn ghost" href="#work">شاهد أعمالنا</a>
     </div>
     <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="head rv"><div><h2>مشاريع مميزة</h2><p class="lead">مشاريع حقيقية نفذها فريقنا من الهيكل الخام حتى التسليم. اضغط «شاهد الصور» لعرض صور الموقع.</p></div></div>
+    <div class="prj">
+      <article class="pc rv"><div class="ph"><img src="../img/otf-studio-floor.jpg" alt="أورنج ثيوري فتنس" width="1400" height="1054" loading="lazy"><span class="st">10 استوديوهات</span></div><div class="bd"><span class="tg">لياقة · تجهيز وكهروميكانيك</span><h3>أورنج ثيوري فتنس</h3><p>تجهيز كامل وأعمال كهروميكانيكية ومدنية لاستوديوهات اللياقة، من الهيكل الخام حتى يوم الافتتاح.</p><div class="mt"><span>الرياض</span><a href="#work" data-f="Fitness studios">شاهد الصور ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="../img/fit-reception.jpg" alt="كلوب بيلاتس" width="1600" height="1200" loading="lazy"><span class="st">7 استوديوهات</span></div><div class="bd"><span class="tg">لياقة · تجهيز وكهروميكانيك</span><h3>كلوب بيلاتس</h3><p>كاونترات الاستقبال وأرضيات الاستوديو والإنارة والأعمال الكهروميكانيكية لفروع كلوب بيلاتس.</p><div class="mt"><span>الرياض</span><a href="#work" data-f="Fitness studios">شاهد الصور ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="../img/pao-ceiling.jpg" alt="مطعم PAO، الرياض بارك مول" width="1400" height="788" loading="lazy"><span class="st">مطعم</span></div><div class="bd"><span class="tg">ضيافة · تجهيز</span><h3>مطعم PAO، الرياض بارك مول</h3><p>سقف شرائح خشبية منحني، كاونتر الخدمة، الأعمال الكهروميكانيكية، أرضيات حجرية واللوحات.</p><div class="mt"><span>الرياض · 2024</span><a href="#work" data-f="Hospitality">شاهد الصور ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="../img/cg-pour-panorama.jpg" alt="كابيتال جيت، المخرج 6" width="1400" height="630" loading="lazy"><span class="st">مشروع كامل</span></div><div class="bd"><span class="tg">مبنى · كهرباء وسباكة</span><h3>كابيتال جيت، المخرج 6</h3><p>أعمال الكهرباء والسباكة على مدى المشروع كاملًا، من الأساسات حتى التسليم.</p><div class="mt"><span>الرياض · 2022 إلى 2024</span><a href="#work" data-f="MEP & civil">شاهد الصور ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="../img/mareez-kiosk-night.jpg" alt="مريز" width="1400" height="631" loading="lazy"><span class="st">مطعم</span></div><div class="bd"><span class="tg">ضيافة · تجهيز</span><h3>مريز</h3><p>أعمال الكشك الخارجي وتجهيز المحل لعلامة مطاعم مريز.</p><div class="mt"><span>الرياض · 2022 إلى 2025</span><a href="#work" data-f="Hospitality">شاهد الصور ›</a></div></div></article>
+      <article class="pc rv"><div class="ph logo"><img src="../clients/kidstrong.png" alt="KidStrong" width="227" height="46" loading="lazy"><span class="st live">قيد التنفيذ</span></div><div class="bd"><span class="tg">لياقة · مدني وكهروميكانيك</span><h3>كيدسترونغ، طريق التخصصي</h3><p>الفرع الأول: 300 م² دور أرضي و100 م² ميزانين، مع أعمال مدنية وكهروميكانيكية كاملة.</p><div class="mt"><span>الرياض · بدأ في ديسمبر 2026</span></div></div></article>
+    </div>
   </div>
 </section>
 
@@ -417,6 +451,7 @@ h1,h2,h3{line-height:1.35;font-weight:700}
 {
 const hero=[
   ['ceiling-round','سقف مضيء · مكتب تنفيذي'],
+  ['otf-studio-floor','استوديو أورنج ثيوري · الرياض'],
   ['fit-reception','استوديو لياقة · الرياض'],
   ['pao-ceiling','تجهيز مطعم · الرياض'],
   ['ceiling-boardroom','سقف مضيء لقاعة اجتماعات'],
@@ -433,23 +468,31 @@ const svc=[
 const cats=['All','Fitness studios','Hospitality','Ceilings','MEP & civil','Buildings'];
 const catL={'All':'الكل','Fitness studios':'استوديوهات اللياقة','Hospitality':'الضيافة','Ceilings':'الأسقف','MEP & civil':'الكهروميكانيك والمدني','Buildings':'المباني'};
 const work=[
+  ['otf-studio-floor','Fitness studios','استوديو أورنج ثيوري جاهز للافتتاح: أجهزة المشي والتجديف والأوزان','الرياض، 2026'],
+  ['cg-pour-panorama','MEP & civil','كابيتال جيت، المخرج 6: الأساسات وصب الخرسانة','الرياض'],
   ['fit-reception','Fitness studios','استقبال وكاونتر الاستوديو','الرياض'],
-  ['fit-cp-kingabdullah','Fitness studios','كلوب بيلاتس، طريق الملك عبدالله: الاستقبال والاستوديو','الرياض'],
+  ['mareez-kiosk-night','Hospitality','كشك مريز الخارجي ليلًا','الرياض'],
   ['ceiling-round','Ceilings','سقف مضيء دائري','مكتب تنفيذي'],
-  ['fit-otf-kingabdullah','Fitness studios','أورنج ثيوري فتنس 09، فرع طريق الملك عبدالله: الاستقبال وصالة التمارين','الرياض'],
+  ['otf-ladies-front','Fitness studios','أورنج ثيوري فتنس للسيدات: الواجهة بعد الإنجاز','الرياض، 2026'],
   ['pao-ceiling','Hospitality','سقف شرائح خشبية منحني','مطعم، الرياض'],
-  ['civil-basement-wide','MEP & civil','هيكل القبو، منظر واسع','الأعمال المدنية'],
-  ['fit-studio-mural','Fitness studios','صالة استوديو بجدارية مطبوعة','الرياض'],
-  ['fit-pilates-finishing','Fitness studios','استوديو بيلاتس في مرحلة التشطيب','الرياض'],
+  ['cg-engineers-rebar','MEP & civil','كابيتال جيت: المهندسون يراجعون المخططات على حديد التسليح','الرياض'],
+  ['otf-studio-rowers','Fitness studios','أرضية استوديو أورنج ثيوري والإنارة وخدمات السقف','الرياض، 2026'],
+  ['cp-shopfront','Fitness studios','كلوب بيلاتس: الواجهة بعد الإنجاز','الرياض، 2026'],
   ['ceiling-boardroom','Ceilings','سقف مضيء لقاعة اجتماعات','مكتب شركة'],
-  ['mep-khurais-night','MEP & civil','مركز تجاري، طريق خريص: أعمال كهروميكانيكية، 2022 إلى 2023','الأعمال الكهروميكانيكية'],
+  ['shell-ductwork','MEP & civil','تركيب مجاري التكييف في هيكل خام','الأعمال الكهروميكانيكية'],
+  ['fit-studio-mural','Fitness studios','صالة استوديو بجدارية مطبوعة','الرياض'],
+  ['mareez-shopfront','Hospitality','مريز: واجهة زجاجية في مرحلة التجهيز','الرياض'],
+  ['fit-pilates-finishing','Fitness studios','استوديو بيلاتس في مرحلة التشطيب','الرياض'],
+  ['cg-slab-conduits','MEP & civil','كابيتال جيت: مواسير الكهرباء مثبتة على تسليح البلاطة','الرياض'],
+  ['otf-studio-setup','Fitness studios','التركيب النهائي للأجهزة قبل التسليم','الرياض، 2026'],
   ['pao-sign','Hospitality','حروف اللوحة على واجهة من القش','مطعم، الرياض'],
-  ['civil-basement-steel','MEP & civil','أعمال البلوك والحديد في القبو','الأعمال المدنية'],
+  ['mep-db-board','MEP & civil','لوحة توزيع بعد الإنجاز','الأعمال الكهروميكانيكية'],
   ['fit-glass-studio','Fitness studios','واجهة استوديو زجاجية بدون إطار','الرياض'],
+  ['shell-ceiling-services','MEP & civil','تركيب خدمات السقف من السقالات','الأعمال الكهروميكانيكية'],
+  ['civil-basement-steel','MEP & civil','أعمال البلوك والحديد في القبو','الأعمال المدنية'],
   ['mep-panel','MEP & civil','توصيلات لوحة التوزيع','الأعمال الكهروميكانيكية'],
   ['fit-reception-wall','Fitness studios','استقبال بجدار كتابي مميز','الرياض'],
   ['ceiling-clinic','Ceilings','سقف مضيء بإطار خشبي','غرفة علاج'],
-  ['pao-floor','Hospitality','أرضية حجرية بفاصل منحني','مطعم، الرياض'],
   ['fit-reception-frames','Fitness studios','استقبال بجدار لوحات','الرياض'],
   ['ceiling-led','Ceilings','شبكة وحدات LED قبل تركيب الغشاء','في الموقع'],
   ['mep-services','MEP & civil','خدمات السقف: مكافحة الحريق والتكييف والكهرباء','الأعمال الكهروميكانيكية'],
@@ -459,9 +502,10 @@ const work=[
   ['ceiling-install-wide','Ceilings','سقف مضيء كبير أثناء التركيب','في الموقع'],
   ['civil-rebar','MEP & civil','تسليح البلاطة قبل صب الخرسانة','الأعمال المدنية'],
   ['civil-column-base','MEP & civil','قاعدة عمود حديدي وخدمات في الموقع','الأعمال المدنية'],
-  ['bld-almalqa-village','Buildings','قرية الملقا','الرياض']
+  ['fit-cp-kingabdullah','Fitness studios','كلوب بيلاتس، طريق الملك عبدالله: الاستقبال والاستوديو','الرياض'],
+  ['fit-otf-kingabdullah','Fitness studios','أورنج ثيوري فتنس 09، فرع طريق الملك عبدالله: الاستقبال وصالة التمارين','الرياض']
 ];
-const dim={"fit-cp-kingabdullah":[1012,683],"fit-otf-kingabdullah":[1021,700],"civil-basement-wide":[1600,721],"fit-pilates-finishing":[1200,1600],"mep-khurais-night":[972,669],"civil-basement-steel":[1600,1232],"civil-column-base":[900,1600],"bld-almalqa-village":[683,543],"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000]};
+const dim={"fit-cp-kingabdullah":[1012,683],"fit-otf-kingabdullah":[1021,700],"civil-basement-wide":[1600,721],"fit-pilates-finishing":[1200,1600],"mep-khurais-night":[972,669],"civil-basement-steel":[1600,1232],"civil-column-base":[900,1600],"bld-almalqa-village":[683,543],"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000],"otf-studio-floor":[1400,1054],"otf-studio-rowers":[1400,1054],"otf-studio-setup":[1400,1054],"otf-ladies-front":[1400,954],"cp-shopfront":[1400,863],"shell-ductwork":[1400,1315],"shell-ceiling-services":[1052,1400],"cg-pour-panorama":[1400,630],"cg-engineers-rebar":[631,1400],"cg-slab-conduits":[1400,788],"mareez-kiosk-night":[1400,631],"mareez-shopfront":[1400,1054],"mep-db-board":[642,1400]};
 const steps=[
   ['<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>','مسح الموقع','يزور فريقنا موقعك ويرسل الصور والفيديو إلى مكتبنا الرئيسي.'],
   ['<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>','تصوّر ثلاثي الأبعاد','يحوّل مهندسونا ومعماريونا فكرتك إلى مناظر واقعية ثلاثية الأبعاد تُرسل مع عرض السعر.'],
@@ -507,6 +551,11 @@ $('grid').addEventListener('click',e=>{const g=e.target.closest('.g');if(!g)retu
 $('lbx').onclick=()=>lb.close();$('lbp').onclick=()=>open(li-1);$('lbn').onclick=()=>open(li+1);
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')open(li-1);if(e.key==='ArrowRight')open(li+1)});
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb'))lb.close()});
+
+
+/* featured projects: open gallery filtered */
+document.querySelectorAll('.pc [data-f]').forEach(a=>a.addEventListener('click',()=>{cur=a.dataset.f;all=true;
+  [...$('chips').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cur));draw()}));
 
 /* drawings */
 $('rail').innerHTML=dwg.map((d,i)=>`<button type="button" class="d" data-i="${i}"><div><img src="../img/${d[0]}.jpg" alt="${d[1]}" loading="lazy"></div><p><small>${d[2]}</small>${d[1]}</p></button>`).join('');

@@ -208,6 +208,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slides img,.s img,.g img,.rv{transition:none!important;transform:none!important}.rv{opacity:1}}
+
+/* featured projects */
+.prj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2)}
+.pc .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg3)}
+.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.pc:hover .ph img{transform:scale(1.05)}
+.pc .ph.logo{display:grid;place-items:center;background:radial-gradient(120% 90% at 100% 0%,rgba(214,180,112,.3),transparent 60%),var(--bg3)}
+.pc .ph.logo img{width:62%;height:auto;object-fit:contain}
+.pc .st{position:absolute;top:14px;inset-inline-start:14px;background:rgba(11,16,32,.78);border:1px solid var(--line);color:var(--gold2);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pc .st.live{background:var(--gold);color:#141008;border-color:var(--gold)}
+.pc .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc .tg{color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pc h3{font-size:28px}
+.pc p{color:var(--ink2);font-size:15px}
+.pc .mt{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#d2ccc1}
+.pc .mt a{color:var(--gold2);font-weight:600;text-decoration:none;white-space:nowrap}
+.pc .mt a:hover{text-decoration:underline}
+@media(max-width:980px){.prj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.prj{grid-template-columns:minmax(0,1fr)}.pc h3{font-size:25px}}
 </style>
 </head>
 <body>
@@ -216,7 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap bar">
     <a class="brand" href="#home"><img src="img/mark-gold.png" alt="SAH KSA Services logo"><span>SAH KSA Services</span></a>
     <nav>
-      <a href="#work">Our work</a><a href="#services">Services</a><a href="#ceilings">Ceilings</a><a href="#drawings">Drawings</a><a href="#process">How we work</a>
+      <a href="#projects">Projects</a><a href="#work">Our work</a><a href="#services">Services</a><a href="#ceilings">Ceilings</a><a href="#drawings">Drawings</a><a href="#process">How we work</a>
       <a class="lang" href="/ar/" lang="ar" hreflang="ar">عربي</a>
       <a class="btn" href="#contact">Get a quote</a>
     </nav>
@@ -295,6 +315,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <a class="btn ghost" href="#work">See our work</a>
     </div>
     <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="head rv"><div><h2>Featured projects</h2><p class="lead">Real projects delivered by our team, from bare shell to handover. Tap “See photos” to open the site pictures.</p></div></div>
+    <div class="prj">
+      <article class="pc rv"><div class="ph"><img src="img/otf-studio-floor.jpg" alt="Orangetheory Fitness" width="1400" height="1054" loading="lazy"><span class="st">10 studios</span></div><div class="bd"><span class="tg">Fitness · Fit-out & MEP</span><h3>Orangetheory Fitness</h3><p>Full fit-out, MEP and civil works for boutique fitness studios, from bare shell to opening day.</p><div class="mt"><span>Riyadh</span><a href="#work" data-f="Fitness studios">See photos ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="img/fit-reception.jpg" alt="Club Pilates" width="1600" height="1200" loading="lazy"><span class="st">7 studios</span></div><div class="bd"><span class="tg">Fitness · Fit-out & MEP</span><h3>Club Pilates</h3><p>Reception counters, studio floors, lighting and MEP for Club Pilates branches.</p><div class="mt"><span>Riyadh</span><a href="#work" data-f="Fitness studios">See photos ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="img/pao-ceiling.jpg" alt="PAO restaurant, Riyadh Park Mall" width="1400" height="788" loading="lazy"><span class="st">Restaurant</span></div><div class="bd"><span class="tg">Hospitality · Fit-out</span><h3>PAO restaurant, Riyadh Park Mall</h3><p>Curved timber-slat ceiling, service counter, MEP, stone floors and signage.</p><div class="mt"><span>Riyadh · 2024</span><a href="#work" data-f="Hospitality">See photos ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="img/cg-pour-panorama.jpg" alt="Capital Gate, Exit 6" width="1400" height="630" loading="lazy"><span class="st">Full build</span></div><div class="bd"><span class="tg">Building · Electrical & plumbing</span><h3>Capital Gate, Exit 6</h3><p>Electrical and plumbing works carried through the whole build, from foundations to handover.</p><div class="mt"><span>Riyadh · 2022 to 2024</span><a href="#work" data-f="MEP & civil">See photos ›</a></div></div></article>
+      <article class="pc rv"><div class="ph"><img src="img/mareez-kiosk-night.jpg" alt="Mareez" width="1400" height="631" loading="lazy"><span class="st">Restaurant</span></div><div class="bd"><span class="tg">Hospitality · Fit-out</span><h3>Mareez</h3><p>Outdoor kiosk and shop fit-out works for the Mareez restaurant brand.</p><div class="mt"><span>Riyadh · 2022 to 2025</span><a href="#work" data-f="Hospitality">See photos ›</a></div></div></article>
+      <article class="pc rv"><div class="ph logo"><img src="clients/kidstrong.png" alt="KidStrong" width="227" height="46" loading="lazy"><span class="st live">Now building</span></div><div class="bd"><span class="tg">Fitness · Civil & MEP</span><h3>KidStrong, Takhassusi Road</h3><p>First branch: 300 m² ground floor and a 100 m² mezzanine, with full civil and MEP works.</p><div class="mt"><span>Riyadh · started December 2026</span></div></div></article>
+    </div>
   </div>
 </section>
 
@@ -400,6 +434,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 {
 const hero=[
   ['ceiling-round','Backlit ceiling · executive office'],
+  ['otf-studio-floor','Orangetheory studio ready for opening · Riyadh'],
   ['fit-reception','Boutique fitness studio · Riyadh'],
   ['pao-ceiling','Restaurant fit-out · Riyadh'],
   ['ceiling-boardroom','Backlit boardroom ceiling'],
@@ -415,23 +450,31 @@ const svc=[
 ];
 const cats=['All','Fitness studios','Hospitality','Ceilings','MEP & civil','Buildings'];
 const work=[
+  ['otf-studio-floor','Fitness studios','Orangetheory studio ready for opening: treadmills, rowers and weights','Riyadh, 2026'],
+  ['cg-pour-panorama','MEP & civil','Capital Gate, Exit 6: foundations and concrete pour','Riyadh'],
   ['fit-reception','Fitness studios','Studio reception and front desk','Riyadh'],
-  ['fit-cp-kingabdullah','Fitness studios','Club Pilates, King Abdullah Road: reception and studio','Riyadh'],
+  ['mareez-kiosk-night','Hospitality','Mareez outdoor kiosk at night','Riyadh'],
   ['ceiling-round','Ceilings','Circular backlit ceiling','Executive office'],
-  ['fit-otf-kingabdullah','Fitness studios','Orangetheory Fitness 09, King Abdullah Branch Road: reception and gym floor','Riyadh'],
+  ['otf-ladies-front','Fitness studios','Orangetheory Fitness Ladies: finished shop front','Riyadh, 2026'],
   ['pao-ceiling','Hospitality','Curved timber-slat ceiling','Restaurant, Riyadh'],
-  ['civil-basement-wide','MEP & civil','Basement structure, wide view','Civil works'],
-  ['fit-studio-mural','Fitness studios','Studio floor with printed mural wall','Riyadh'],
-  ['fit-pilates-finishing','Fitness studios','Pilates studio at finishing stage','Riyadh'],
+  ['cg-engineers-rebar','MEP & civil','Capital Gate: engineers checking drawings on the rebar','Riyadh'],
+  ['otf-studio-rowers','Fitness studios','Orangetheory studio floor, lighting and ceiling services','Riyadh, 2026'],
+  ['cp-shopfront','Fitness studios','Club Pilates: finished shop front','Riyadh, 2026'],
   ['ceiling-boardroom','Ceilings','Backlit boardroom ceiling','Corporate office'],
-  ['mep-khurais-night','MEP & civil','Commercial centre, Khurais Road: electromechanical works, 2022 to 2023','MEP works'],
+  ['shell-ductwork','MEP & civil','HVAC ductwork going in on a bare shell','MEP works'],
+  ['fit-studio-mural','Fitness studios','Studio floor with printed mural wall','Riyadh'],
+  ['mareez-shopfront','Hospitality','Mareez: glass shop front at fit-out stage','Riyadh'],
+  ['fit-pilates-finishing','Fitness studios','Pilates studio at finishing stage','Riyadh'],
+  ['cg-slab-conduits','MEP & civil','Capital Gate: electrical conduits fixed on the slab reinforcement','Riyadh'],
+  ['otf-studio-setup','Fitness studios','Final equipment set-up before handover','Riyadh, 2026'],
   ['pao-sign','Hospitality','Signage letters on thatch fascia','Restaurant, Riyadh'],
-  ['civil-basement-steel','MEP & civil','Basement blockwork and steel works','Civil works'],
+  ['mep-db-board','MEP & civil','Finished distribution board','MEP works'],
   ['fit-glass-studio','Fitness studios','Frameless glass studio front','Riyadh'],
+  ['shell-ceiling-services','MEP & civil','Ceiling services installed from the scaffold','MEP works'],
+  ['civil-basement-steel','MEP & civil','Basement blockwork and steel works','Civil works'],
   ['mep-panel','MEP & civil','Distribution board wiring','MEP works'],
   ['fit-reception-wall','Fitness studios','Reception with typographic feature wall','Riyadh'],
   ['ceiling-clinic','Ceilings','Backlit ceiling with timber cove','Treatment room'],
-  ['pao-floor','Hospitality','Stone floor with curved junction','Restaurant, Riyadh'],
   ['fit-reception-frames','Fitness studios','Reception with framed art wall','Riyadh'],
   ['ceiling-led','Ceilings','LED module grid before the membrane','On site'],
   ['mep-services','MEP & civil','Ceiling services: fire fighting, HVAC and power','MEP works'],
@@ -441,9 +484,10 @@ const work=[
   ['ceiling-install-wide','Ceilings','Large backlit ceiling during install','On site'],
   ['civil-rebar','MEP & civil','Slab reinforcement before the pour','Civil works'],
   ['civil-column-base','MEP & civil','Steel column base and services on site','Civil works'],
-  ['bld-almalqa-village','Buildings','Almalqa Village','Riyadh']
+  ['fit-cp-kingabdullah','Fitness studios','Club Pilates, King Abdullah Road: reception and studio','Riyadh'],
+  ['fit-otf-kingabdullah','Fitness studios','Orangetheory Fitness 09, King Abdullah Branch Road: reception and gym floor','Riyadh']
 ];
-const dim={"fit-cp-kingabdullah":[1012,683],"fit-otf-kingabdullah":[1021,700],"civil-basement-wide":[1600,721],"fit-pilates-finishing":[1200,1600],"mep-khurais-night":[972,669],"civil-basement-steel":[1600,1232],"civil-column-base":[900,1600],"bld-almalqa-village":[683,543],"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000]};
+const dim={"fit-cp-kingabdullah":[1012,683],"fit-otf-kingabdullah":[1021,700],"civil-basement-wide":[1600,721],"fit-pilates-finishing":[1200,1600],"mep-khurais-night":[972,669],"civil-basement-steel":[1600,1232],"civil-column-base":[900,1600],"bld-almalqa-village":[683,543],"fit-reception":[1600,1200],"ceiling-round":[1100,1430],"pao-ceiling":[1400,788],"fit-studio-mural":[1400,1050],"ceiling-boardroom":[1400,1065],"pao-sign":[900,1200],"fit-glass-studio":[900,1200],"mep-panel":[800,1000],"fit-reception-wall":[1200,900],"ceiling-clinic":[452,678],"pao-floor":[900,1200],"fit-reception-frames":[1200,800],"ceiling-led":[900,1273],"mep-services":[1100,825],"fit-reception-night":[900,1200],"ceiling-install":[900,1273],"civil-blockwork":[800,1067],"ceiling-install-wide":[1000,769],"civil-rebar":[800,1000],"otf-studio-floor":[1400,1054],"otf-studio-rowers":[1400,1054],"otf-studio-setup":[1400,1054],"otf-ladies-front":[1400,954],"cp-shopfront":[1400,863],"shell-ductwork":[1400,1315],"shell-ceiling-services":[1052,1400],"cg-pour-panorama":[1400,630],"cg-engineers-rebar":[631,1400],"cg-slab-conduits":[1400,788],"mareez-kiosk-night":[1400,631],"mareez-shopfront":[1400,1054],"mep-db-board":[642,1400]};
 const steps=[
   ['<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>','Site survey','Our team visits your site and sends photos and video to head office.'],
   ['<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>','3D concept','Engineers and architects turn your idea into realistic 3D views, sent with the quotation.'],
@@ -489,6 +533,11 @@ $('grid').addEventListener('click',e=>{const g=e.target.closest('.g');if(!g)retu
 $('lbx').onclick=()=>lb.close();$('lbp').onclick=()=>open(li-1);$('lbn').onclick=()=>open(li+1);
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')open(li-1);if(e.key==='ArrowRight')open(li+1)});
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb'))lb.close()});
+
+
+/* featured projects: open gallery filtered */
+document.querySelectorAll('.pc [data-f]').forEach(a=>a.addEventListener('click',()=>{cur=a.dataset.f;all=true;
+  [...$('chips').children].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cur));draw()}));
 
 /* drawings */
 $('rail').innerHTML=dwg.map((d,i)=>`<button type="button" class="d" data-i="${i}"><div><img src="img/${d[0]}.jpg" alt="${d[1]}" loading="lazy"></div><p><small>${d[2]}</small>${d[1]}</p></button>`).join('');
