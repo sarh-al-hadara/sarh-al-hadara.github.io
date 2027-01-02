@@ -86,6 +86,65 @@ canvas#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-ac
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<!--sah-theme-2027-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<style>
+:root{--navy:#0b1020;--dk2:#4b5163;--gd:#c9a45c;--gdd:#94702f;--gdl:#e6cc93;--ln:#e5e2da;--serif:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;--sans:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root[dir=rtl]{--serif:'IBM Plex Sans Arabic','Inter Tight',system-ui,sans-serif;--sans:'IBM Plex Sans Arabic','Inter Tight',system-ui,sans-serif}
+body{-webkit-font-smoothing:antialiased}
+header{background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border-bottom:1px solid rgba(11,16,32,.06)}
+.brand{color:var(--navy)!important;font:600 17px/1.1 var(--sans)!important;letter-spacing:-.01em}
+:root[dir=rtl] .brand{letter-spacing:0}
+.brand img{height:34px!important}
+.lang,.pill{background:#fff!important;color:var(--navy)!important;border:1px solid rgba(11,16,32,.16)!important;font:400 15px/1 var(--sans)!important;min-height:42px!important;border-radius:999px!important}
+.quote{background:var(--navy)!important;color:#fff!important;font:500 14px/1 var(--sans)!important;min-height:42px!important;padding:0 18px!important}
+.lang:focus-visible,.pill:focus-visible,.quote:focus-visible,.brand:focus-visible{outline:2px solid var(--gd)!important;outline-offset:2px}
+
+:root{color-scheme:light;--bg:#fff;--bg2:#f5f3ee;--panel:#fff;--ink:#0b1020;--ink2:#4b5163;--gold:#c9a45c;--gold2:#94702f;--line:#e5e2da}
+body{background:#fff;color:var(--navy)}
+header{padding:12px 16px}
+.stage{margin:10px 10px 0;border-radius:24px;overflow:hidden;background:radial-gradient(110% 80% at 50% 45%,#1d2747 0%,#111933 55%,#0b1020 100%)}
+.over{color:#fff;padding:16px 18px}
+.over h1{font:500 32px/1.02 var(--serif)!important;letter-spacing:-.035em;color:#fff}
+:root[dir=rtl] .over h1{letter-spacing:0;line-height:1.3!important;font-size:26px!important}
+.over p{color:rgba(255,255,255,.82);font-size:14px;font-weight:300}
+.hint{color:var(--gdl);background:rgba(11,16,32,.6);border-color:rgba(230,204,147,.3)}
+.load{color:var(--gdl)}
+.panel{background:#fff;border-top:0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));gap:14px}
+.prog i{background:#ece9e1;height:3px}
+.prog i.on{background:var(--navy)}
+.sh h2{font:500 24px/1.15 var(--serif)!important;letter-spacing:-.025em}
+:root[dir=rtl] .sh h2{letter-spacing:0;font-size:20px!important;line-height:1.5!important}
+.sh small{color:var(--dk2)}
+.opt{background:#fff;border:1px solid var(--ln);border-radius:18px;color:var(--navy);transition:border-color .25s,box-shadow .25s,transform .2s}
+.opt:hover{border-color:rgba(11,16,32,.35)}
+.opt[aria-pressed=true]{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy) inset,0 10px 24px -14px rgba(11,16,32,.45)}
+.sw{color:var(--gdd);border-color:rgba(11,16,32,.08)}
+.btn{border-radius:999px;background:#fff;border:1px solid rgba(11,16,32,.2);color:var(--navy);font-weight:500;min-height:50px;padding:0 22px}
+.btn.gold{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.wa{background:#1f8f55;color:#fff;border-color:transparent}
+.note{color:var(--dk2)}
+.sum li span{color:var(--gdd)}
+.guide{background:#f5f3ee;border:0;border-radius:18px;padding:14px 16px}
+.guide p{color:var(--gdd)}
+.tag{border-color:var(--ln);color:var(--dk2)}
+.tag.ready{color:#1d7a47;border-color:rgba(29,122,71,.35)}
+.tag.custom{color:var(--gdd);border-color:rgba(148,112,47,.35)}
+.modal{background:rgba(11,16,32,.72)}
+.box{background:#fff;border:0;border-radius:26px;padding:18px;color:var(--navy)}
+.box h3{font:500 24px/1.2 var(--serif)!important;letter-spacing:-.02em}
+.busy{background:rgba(255,255,255,.86);color:var(--navy)}
+.toast{color:var(--gdd)}
+@media(min-width:900px){
+ .stage{margin:16px 0 16px 16px;border-radius:28px}
+ :root[dir=rtl] .stage{margin:16px 16px 16px 0}
+ .panel{border-inline-start:0;padding:24px 24px 24px 20px}
+ .over{padding:24px 28px}
+ .over h1{font-size:56px!important}
+ :root[dir=rtl] .over h1{font-size:40px!important}
+ .sh h2{font-size:28px!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
